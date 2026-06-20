@@ -150,7 +150,7 @@ flutter doctor
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ayman24h/Modern-Academy-portal-.git
+git clone https://github.com/ayman24h/college-portal-system.git
 cd Modern-Academy-portal-
 ```
 
